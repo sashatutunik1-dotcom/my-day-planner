@@ -1,0 +1,11 @@
+/Готовое/
+/work/
+*.xml
+*.tmp
+*.exe
+*.zip
+*.user
+*.pdb
+.vs/
+bin/
+obj/
